@@ -1,0 +1,36 @@
+Docker project commands
+
+cd d:
+
+pwd
+
+mkdir docker_project 
+cd dockerproject/
+mkdir python java nodejs
+
+cd python
+vi app.py
+vi Dockerfile
+docker build -t my-python-app .
+docker run my-python-app
+
+cd /d/docker_project/java
+vi Main.java
+vi Dockerfile
+docker build -t java-app . 
+docker run java-app
+
+cd /d/docker_project/nodejs
+vi app.js
+vi Dockerfile
+docker build -t node-app .
+docker run node-app
+
+cd /d/docker_prject/
+
+git init
+git add . 
+git commit -m "commit 1"
+git remote add origin https://github.com//madhulika9955/Madhulika_docker-project_113_wt.git
+git branch -m main
+git push -u origion main
